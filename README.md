@@ -34,7 +34,7 @@ Welcome to my GitHub profile! I'm passionate about data analysis, exploring insi
 
 ## 🤝 Connect With Me
 
-- LinkedIn: [My LinkedIn Profile](linkedin.com/in/sandhiya-r-4b3153338)
+- LinkedIn: [LinkedIn](https://www.linkedin.com/in/sandhiya-r-4b3153338/)
 
 ---
 
