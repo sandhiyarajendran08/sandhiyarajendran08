@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi there, I'm Sandhiya R! 👋
 
-<!--
-**sandhiyarajendran08/sandhiyarajendran08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | SQL | Python | Power BI
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm passionate about data analysis, exploring insights, and solving real-world problems using data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+
+- 🎓 B.Sc. Mathematics graduate.
+- 📊 Interested in Data Analytics.
+- 💻 Developing skills in SQL, Python, and Power BI.
+- 🚀 Exploring data processing and big data technologies.
+- 🌱 Continuously learning and improving my technical skills.
+
+## 🛠️ Technical Skills
+
+**Programming:** Python, SQL
+
+**Data Analysis:** Pandas, NumPy
+
+**Data Visualization:** Power BI
+
+**Big Data:** PySpark, Apache Spark
+
+**Data Platforms:** Databricks, Delta Lake
+
+**Workflow Orchestration:** Apache Airflow
+
+**Database:** MySQL
+
+## 📜 Certifications
+
+- Data Engineering Certification – TechPanda&#x20;
+
+## 🤝 Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](linkedin.com/in/sandhiya-r-4b3153338)
+
+---
+
+⭐ Thank you for visiting my profile!
